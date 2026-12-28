@@ -22,7 +22,7 @@
 
 <h1>Walking Island Privacy Policy</h1>
 <p class="lang"><a href="../privacy.html">한국어</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../zh-hans/privacy.html">简体中文</a> · <a href="../zh-hant/privacy.html">繁體中文</a></p>
-<p class="updated">Effective December 18, 2026 (previously December 12, 2026)</p>
+<p class="updated">Effective December 28, 2026 (previously December 18, 2026)</p>
 <p class="updated">This page is an English translation of the Korean original. If the English and Korean versions differ, the Korean version prevails.</p>
 
 <p>Walking Island ("the app") is run by 비커즈 (Because, "we", "us"). This policy explains what personal
@@ -168,6 +168,7 @@ Everything in the app works without them.</p>
   <li>The server uses them only to ask Apple (WeatherKit) for the weather in that cell of about 10 km, and
       <b>does not store them with your island.</b> Weather for each cell is cached for 30 minutes without any island
       number.</li>
+  <li><b>City stamps</b>: your approximate location is also used when you collect a stamp for a city you have visited. It is compared only on your device, and neither the coordinates nor the cities you have stamped are sent to our server.</li>
   <li>Your location is never used for advertising and is not given to third parties, apart from the weather lookup.</li>
   <li>You do not have to allow it. If you don't, your island uses the default (Seoul) times and weather.
       You can turn it off at any time in your phone's settings.</li>
@@ -222,10 +223,14 @@ Everything in the app works without linking.</p>
 <a href="https://support.google.com/admob/answer/6128543" target="_blank">how AdMob uses data</a>.</p>
 
 <h2>14. In-app purchases</h2>
-<p>Pebble purchases are handled by Apple's App Store on iPhone and by Google Play billing on Android.
+<p>Pebble and subscription purchases are handled by Apple's App Store on iPhone and by Google Play billing on Android.
 The app never sees your card or payment details.</p>
 <p>Our server keeps a purchase record (player number, island name at the time, product, transaction ID, platform, and
-time). This record is kept for 5 years from the payment date, as required by Korea's Act on Consumer Protection in
+time). For a subscription, it also keeps the subscription number (the purchase token on Android), the period paid for, when it ends,
+whether it renews automatically, and the payment status (active, grace period, on hold, ended, refunded).
+We use this only to provide the subscription benefits and to reflect renewals, cancellations and refunds.
+The App Store notifies our server when a subscription is renewed, cancelled or refunded, and our server checks the subscription status with Google Play from time to time.
+This record is kept for 5 years from the payment date, as required by Korea's Act on Consumer Protection in
 Electronic Commerce, and then deleted.</p>
 
 <h2>15. Notifications</h2>
@@ -269,7 +274,7 @@ address, and time), which are deleted within 14 days at most.</p>
   <tr><td>Bugs and ideas</td><td>Kept until handled, then deleted 1 year after being handled (unhandled ones are kept). Deleted with the island</td></tr>
   <tr><td>Operator action logs</td><td>1 year. Deleting an island removes its island name from these logs</td></tr>
   <tr><td>Notification token</td><td>Until the device refuses notifications or the app is deleted</td></tr>
-  <tr><td>Purchase records</td><td>5 years from the payment date (Korea's Act on Consumer Protection in Electronic Commerce). Expired records are cleared out daily</td></tr>
+  <tr><td>Purchase records (including subscription records)</td><td>5 years from the payment date (Korea's Act on Consumer Protection in Electronic Commerce). Expired records are cleared out daily</td></tr>
   <tr><td>Access logs</td><td>Up to 14 days</td></tr>
   <tr><td>Location coordinates</td><td>Not stored (weather for each cell is cached for 30 minutes without any island number)</td></tr>
   <tr><td>Weather name, time zone and sun times shown in Browse (only if you turn it on)</td><td>Until you turn it off in Settings, then deleted from the server right away</td></tr>
@@ -287,10 +292,10 @@ Apple, Code Town), the information is transferred abroad over the network.</p>
   <tr><th>Company (country)</th><th>What it does</th><th>Information</th></tr>
   <tr><td>Amazon Web Services (Korea, Seoul region)</td><td>Server hosting</td><td>All information stored on our server</td></tr>
   <tr><td>Google LLC (USA)</td>
-      <td>AdMob ads, Firebase Cloud Messaging (Android notifications), Google Play purchase verification, Google sign-in (if linked)</td>
+      <td>AdMob ads, Firebase Cloud Messaging (Android notifications), Google Play purchase and subscription status verification, Google sign-in (if linked)</td>
       <td>Device information and advertising ID, Android notification token, purchase token, sign-in token</td></tr>
   <tr><td>Apple Inc. (USA)</td>
-      <td>APNs (iPhone notifications), App Store purchase verification, Apple Search Ads install source, WeatherKit weather, Sign in with Apple (if linked)</td>
+      <td>APNs (iPhone notifications), App Store purchase and subscription status verification, Apple Search Ads install source, WeatherKit weather, Sign in with Apple (if linked)</td>
       <td>iPhone notification token, purchase information, install source information, coordinates of a cell of about 10 km, sign-in token</td></tr>
   <tr><td>Kakao Corp. (Korea)</td><td>Kakao sign-in (if linked), KakaoTalk sharing</td><td>Sign-in token, share card image</td></tr>
   <tr><td>Code Town Inc. (Shorebird) (USA)</td><td>App updates: checks for and downloads fixes when you open the app</td><td>Random install identifier (not linked to your island), app version, device type (iPhone or Android, processor type), installed update number, update failure details</td></tr>
@@ -309,7 +314,8 @@ Apple, Code Town), the information is transferred abroad over the network.</p>
       links, your island's activity log, the bugs and ideas you sent, the reports your island made and the reports about
       it, and your island name change history from our server. The cells you painted on Everyone's Tree stay in the
       picture but are no longer linked to your island, and your island name is also removed from operator action logs.
-      Only purchase records remain, kept for 5 years from the payment date. <b>This cannot be undone.</b></li>
+      Only purchase records remain, kept for 5 years from the payment date.
+      Deleting your island does not cancel a store subscription. While the subscription is still active, we use its record to carry it over to the island you start next. <b>This cannot be undone.</b></li>
   <li><b>Unlinking only</b>: you can unlink your account yourself under "Link account" in Settings.</li>
   <li><b>Birthday and gender</b>: deleting them under "Birthday and gender" in your profile removes them from our server
       right away.</li>
